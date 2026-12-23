@@ -4,12 +4,11 @@
 
 ### Dites-lui quoi faire. En français. Il s'occupe du reste.
 
-**🏆 Lauréat du sujet iQANTO, 1er sur trois équipes, au Hackathon IA Code4Sud × Oreus 2026**
+**🏆 Lauréat de l'Agentic Robotics Challenge, sujet iQANTO, 1er sur trois équipes<br>Hackathon IA Code4Sud × Oreus 2026**
 
 *Un agent IA qui pilote un bras robotique SO-101 à partir d'une simple phrase :<br>il observe, planifie, agit, vérifie son travail… et demande quand il a un doute.*
 
-[![Démo en ligne](https://img.shields.io/badge/▶_Démo-en_ligne-2ea44f?style=for-the-badge)](http://146.59.131.64:8100/)
-[![Vidéo](https://img.shields.io/badge/🎬_Vidéo-2_min_45-e34c26?style=for-the-badge)](ClawBot_Demo.mp4)
+[![Vidéo](https://img.shields.io/badge/🎬_Vidéo-1_min_43-e34c26?style=for-the-badge)](ClawBot_Demo_Range_tout.mp4)
 [![Doc technique](https://img.shields.io/badge/📘_Doc-technique-1f6feb?style=for-the-badge)](code/clawbot/README.md)
 
 ![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)
@@ -25,6 +24,9 @@
 </div>
 
 ---
+
+> **À savoir.** Pendant le hackathon, ClawBot pilotait la simulation en ligne d'iQANTO, qui reproduit son bras SO-101.
+> Cet accès est fermé depuis.
 
 ## ✨ En chiffres
 
@@ -70,7 +72,7 @@ réponse, les tokens Oreus réellement consommés (entrée et sortie), puis le c
 signalés comme estimations et calculés comme dans le panneau Statistiques. Sans usage rapporté par Oreus, la ligne
 affiche « non disponible ».
 
-### 👁️ Ce que voit le robot (essai réel sur la sandbox iQANTO)
+### 👁️ Ce que voit le robot (essai sur la simulation en ligne d'iQANTO)
 
 > **Vous :** « Dépose le grand cube jaune sur le plateau de droite. »
 
@@ -108,7 +110,7 @@ flowchart LR
 ```bash
 cd code
 python -m clawbot serve --dry-run       # interface sur http://127.0.0.1:8100, scène simulée
-python -m clawbot serve                 # même interface, vrai bras (sandbox via Tailscale)
+python -m clawbot serve                 # même interface, simulation d'iQANTO (accès fermé depuis le hackathon)
 python -m clawbot dry-run --bench 30    # mesure la justesse de l'agent sur 30 scènes aléatoires
 docker compose up -d --build            # déploiement
 ```
@@ -132,9 +134,9 @@ Jay/documents/architecture.md   architecture détaillée
 <details>
 <summary>🧪 <b>Le premier prototype</b> (agent + simulateur, avant l'accès à la sandbox)</summary>
 
-Avant d'avoir le vrai bras, nous avons construit un simulateur qui réplique l'API iQANTO (mêmes chemins, mêmes
+Avant d'avoir accès à la simulation d'iQANTO, nous avons construit un simulateur qui réplique l'API iQANTO (mêmes chemins, mêmes
 payloads) et un premier agent en cinq couches : perception, monde symbolique, planification, exécution, vérification.
-Passer du simulateur au réel se limite à changer `base_url`. Voir `code/agent`, `code/sim` et
+Passer de notre simulateur à celui d'iQANTO se limite à changer `base_url`. Voir `code/agent`, `code/sim` et
 [`Jay/documents/architecture.md`](Jay/documents/architecture.md).
 
 </details>
@@ -145,7 +147,7 @@ Passer du simulateur au réel se limite à changer `base_url`. Voir `code/agent`
 
 Équipe 06 du **Hackathon IA Code4Sud × Oreus** — L'Épopée, Marseille, 16-18 décembre 2026,
 avec HPE et AMD, soutenu par Bpifrance.
-ClawBot y a remporté le titre de lauréat du sujet iQANTO, devant deux autres équipes.
+ClawBot y a remporté l'**Agentic Robotics Challenge**, le sujet d'iQANTO, devant deux autres équipes.
 
 **Nicolas Audibert** · **Maxime Coustabeau** · **Imane El Halimi** · **Jules Liegeois** — Epitech & Simplon Sud
 

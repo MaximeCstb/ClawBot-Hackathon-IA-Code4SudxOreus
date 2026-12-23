@@ -113,7 +113,7 @@ python -m clawbot run S2 --seed 3                    # seed fixée
 python -m clawbot run S1 --consigne "Dépose le cube rouge sur le plateau bleu."
 python -m clawbot run-all --seeds 1 2 3              # S1-S4, S8, S9 ; bilan dans runs/bilan.md
 python -m clawbot run-all --scenarios S3 S4 --seeds 1 2
-python -m clawbot serve                              # interface sur http://127.0.0.1:8100, vrai bras
+python -m clawbot serve                              # interface sur http://127.0.0.1:8100, simulation d'iQANTO
 python -m clawbot serve --dry-run                    # interface en simulation : la sandbox n'est jamais appelée
 python -m clawbot dry-run "Les grands cubes vont sur le plateau rouge." "Range la zone de travail et vérifie le résultat."
 python -m clawbot dry-run --bench 30 --no-oreus      # justesse de l'agent sur 30 scènes par cas
@@ -239,7 +239,7 @@ n'est disponible que sur une page sécurisée (`https://` ou `localhost`).
   de la mâchoire fixe : la prise est décalée d'un demi-côté de cube.
 - **Vérification** :
   - *saisie* : la caméra de pince doit montrer plus de 22 % de la couleur du cube entre les mâchoires, avec une pince
-    pas refermée à fond (vrais essais : 25 à 66 % et 17 à 26° cube tenu ; 9 à 19 % et ~2° pince vide) ; sinon
+    pas refermée à fond (essais sur la simulation d'iQANTO : 25 à 66 % et 17 à 26° cube tenu ; 9 à 19 % et ~2° pince vide) ; sinon
     nouvelle perception et nouvel essai, 3 au plus ;
   - *avant de lâcher* : nouveau contrôle au-dessus du plateau ; si le cube a glissé, la pince ne s'ouvre pas, l'agent
     le retrouve sur la table et le reprend une fois ;
@@ -279,7 +279,7 @@ cube sans plateau + destination) :
 | triplés | 158/180 | 0 |
 
 Chaque échec est reconnu et expliqué (cube impossible à saisir 3 fois). Avec l'agent Oreus pour la compréhension :
-48/48 (8 scènes par cas). Sur les 31 scènes enregistrées lors des vrais essais : 31/31 rangées, question posée dans
+48/48 (8 scènes par cas). Sur les 31 scènes enregistrées lors des essais sur la simulation d'iQANTO : 31/31 rangées, question posée dans
 les 22 où un cube n'avait pas de plateau de sa couleur. Limite : la perception est parfaite en simulation, c'est le
 raisonnement qui est mesuré, pas la vision ni les gestes.
 
