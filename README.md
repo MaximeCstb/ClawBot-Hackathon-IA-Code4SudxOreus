@@ -41,11 +41,13 @@ Le défi : mettre un agent IA aux commandes d'un bras robotique. Un jury, un seu
 
 </div>
 
-**Ce que l'équipe a présenté au jury :**
+### 💬 Les retours du jury
 
-- 🗣️ **Comprendre** : une consigne en français courant devient un objectif précis, et une consigne floue déclenche une question.
-- 🦾 **Agir** : l'agent repère cubes et plateaux, planifie ses gestes et pilote le bras tout seul.
-- ✅ **Vérifier** : il contrôle chaque dépôt, puis le résultat final, règle par règle.
+> « Clairement très fort, bravo. Le fine-tuning était mieux que le contexte pour la suite. »
+
+> « Top : les slides dynamiques, présentation très jolie. L'idée originale et efficace de faire un tutoriel. »
+
+<sub>Retours anonymes transmis à l'équipe après son passage.</sub>
 
 ---
 
