@@ -4,6 +4,8 @@
 
 ### Dites-lui quoi faire. En français. Il s'occupe du reste.
 
+**🏆 Lauréat du sujet iQANTO, 1er sur trois équipes, au Hackathon IA Code4Sud × Oreus 2026**
+
 *Un agent IA qui pilote un bras robotique SO-101 à partir d'une simple phrase :<br>il observe, planifie, agit, vérifie son travail… et demande quand il a un doute.*
 
 [![Démo en ligne](https://img.shields.io/badge/▶_Démo-en_ligne-2ea44f?style=for-the-badge)](http://146.59.131.64:8100/)
@@ -143,6 +145,7 @@ Passer du simulateur au réel se limite à changer `base_url`. Voir `code/agent`
 
 Équipe 06 du **Hackathon IA Code4Sud × Oreus** — L'Épopée, Marseille, 16-18 décembre 2026,
 avec HPE et AMD, soutenu par Bpifrance.
+ClawBot y a remporté le titre de lauréat du sujet iQANTO, devant deux autres équipes.
 
 **Nicolas Audibert** · **Maxime Coustabeau** · **Imane El Halimi** · **Jules Liegeois** — Epitech & Simplon Sud
 
