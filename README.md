@@ -8,7 +8,7 @@
 
 *Un agent IA qui pilote un bras robotique SO-101 à partir d'une simple phrase :<br>il observe, planifie, agit, vérifie son travail… et demande quand il a un doute.*
 
-[![Vidéo](https://img.shields.io/badge/🎬_Vidéo-1_min_43-e34c26?style=for-the-badge)](ClawBot_Demo_Range_tout.mp4)
+[![Vidéo](https://img.shields.io/badge/🎬_Vidéo-1_min_43-e34c26?style=for-the-badge)](#-clawbot-en-vidéo)
 [![Doc technique](https://img.shields.io/badge/📘_Doc-technique-1f6feb?style=for-the-badge)](code/clawbot/README.md)
 
 ![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)
@@ -109,14 +109,27 @@ affiche « non disponible ».
 
 ---
 
-## 🎥 L'interface en vidéo
+## 🎥 ClawBot en vidéo
 
-| 👋 La présentation (1 min 13) | 🧭 Le tutoriel (2 min 47) |
-|:---:|:---:|
-| [![Voir la vidéo de la présentation de ClawBot](captures/video-presentation.jpg)](videos/clawbot-presentation.mp4) | [![Voir la vidéo du tutoriel de ClawBot](captures/video-tutoriel.jpg)](videos/clawbot-tutoriel.mp4) |
-| L'histoire du projet en 7 écrans, à la première visite. | La visite guidée de l'interface en 19 étapes. |
+### 🦾 La démonstration (1 min 43, en accéléré)
 
-<sub>Vidéos sans son, filmées sur la scène simulée (`serve --dry-run`).</sub>
+ClawBot range toute la zone de travail, sur la simulation en ligne d'iQANTO.
+
+https://github.com/user-attachments/assets/6725628f-85ed-4340-94d3-f236141dec16
+
+### 👋 La présentation (1 min 13)
+
+L'histoire du projet en 7 écrans, affichée à la première visite.
+
+https://github.com/user-attachments/assets/4453038b-c02d-40d6-a8e0-4229b91eb5b3
+
+### 🧭 Le tutoriel (2 min 47)
+
+La visite guidée de l'interface en 19 étapes, filmée en simulation locale (`serve --dry-run`).
+
+https://github.com/user-attachments/assets/f9ae8eff-a51c-4301-9d16-0f5eb2ade103
+
+<sub>Vidéos sans son. Fichiers à télécharger : [démonstration](ClawBot_Demo_Range_tout.mp4), [présentation](videos/clawbot-presentation.mp4), [tutoriel](videos/clawbot-tutoriel.mp4).</sub>
 
 ---
 
