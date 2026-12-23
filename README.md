@@ -25,6 +25,30 @@
 
 ---
 
+## 🏆 Projet lauréat du hackathon
+
+**ClawBot a remporté l'Agentic Robotics Challenge**, le sujet porté par iQANTO au Hackathon IA Code4Sud × Oreus.
+Le défi : mettre un agent IA aux commandes d'un bras robotique. Un jury, un seul lauréat par sujet.
+
+<div align="center">
+
+| 🥇 **1er sur 3** | ⏱️ **3 jours** | 👥 **28 étudiants** | 📍 **Marseille** |
+|:---:|:---:|:---:|:---:|
+| équipes en lice<br>sur le sujet iQANTO | pour tout construire,<br>du premier prototype à la démo | répartis en 6 équipes<br>et 2 sujets | L'Épopée,<br>16-18 décembre 2026 |
+
+<img src="captures/code4sud-laureat.jpg" alt="Page d'accueil du site du hackathon : ClawBot, équipe 06, y est affiché comme projet lauréat de l'Agentic Robotics Challenge" width="85%">
+<br><em>ClawBot affiché comme projet lauréat sur le site officiel du hackathon.</em>
+
+</div>
+
+**Ce que l'équipe a présenté au jury :**
+
+- 🗣️ **Comprendre** : une consigne en français courant devient un objectif précis, et une consigne floue déclenche une question.
+- 🦾 **Agir** : l'agent repère cubes et plateaux, planifie ses gestes et pilote le bras tout seul.
+- ✅ **Vérifier** : il contrôle chaque dépôt, puis le résultat final, règle par règle.
+
+---
+
 > **À savoir.** Pendant le hackathon, ClawBot pilotait la simulation en ligne d'iQANTO, qui reproduit son bras SO-101.
 > Cet accès est fermé depuis.
 
@@ -147,12 +171,6 @@ Passer de notre simulateur à celui d'iQANTO se limite à changer `base_url`. Vo
 
 Équipe 06 du **Hackathon IA Code4Sud × Oreus** — L'Épopée, Marseille, 16-18 décembre 2026,
 avec HPE et AMD, soutenu par Bpifrance.
-ClawBot y a remporté l'**Agentic Robotics Challenge**, le sujet d'iQANTO, devant deux autres équipes.
-
-<div align="center">
-<img src="captures/code4sud-laureat.jpg" alt="Page d'accueil du site du hackathon : ClawBot, équipe 06, y est affiché comme projet lauréat de l'Agentic Robotics Challenge" width="80%">
-<br><em>ClawBot, projet lauréat, sur le site officiel du hackathon.</em>
-</div>
 
 **Nicolas Audibert** · **Maxime Coustabeau** · **Imane El Halimi** · **Jules Liegeois** — Epitech & Simplon Sud
 
