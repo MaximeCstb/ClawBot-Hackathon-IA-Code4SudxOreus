@@ -109,6 +109,17 @@ affiche « non disponible ».
 
 ---
 
+## 🎥 L'interface en vidéo
+
+| 👋 La présentation (1 min 13) | 🧭 Le tutoriel (2 min 47) |
+|:---:|:---:|
+| [![Voir la vidéo de la présentation de ClawBot](captures/video-presentation.jpg)](videos/clawbot-presentation.mp4) | [![Voir la vidéo du tutoriel de ClawBot](captures/video-tutoriel.jpg)](videos/clawbot-tutoriel.mp4) |
+| L'histoire du projet en 7 écrans, à la première visite. | La visite guidée de l'interface en 19 étapes. |
+
+<sub>Vidéos sans son, filmées sur la scène simulée (`serve --dry-run`).</sub>
+
+---
+
 ## ⚙️ Comment ça marche
 
 ```mermaid
