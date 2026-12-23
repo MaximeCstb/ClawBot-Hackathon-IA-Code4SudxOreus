@@ -149,6 +149,11 @@ Passer de notre simulateur à celui d'iQANTO se limite à changer `base_url`. Vo
 avec HPE et AMD, soutenu par Bpifrance.
 ClawBot y a remporté l'**Agentic Robotics Challenge**, le sujet d'iQANTO, devant deux autres équipes.
 
+<div align="center">
+<img src="captures/code4sud-laureat.jpg" alt="Page d'accueil du site du hackathon : ClawBot, équipe 06, y est affiché comme projet lauréat de l'Agentic Robotics Challenge" width="80%">
+<br><em>ClawBot, projet lauréat, sur le site officiel du hackathon.</em>
+</div>
+
 **Nicolas Audibert** · **Maxime Coustabeau** · **Imane El Halimi** · **Jules Liegeois** — Epitech & Simplon Sud
 
 <div align="center">
